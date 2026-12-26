@@ -20,11 +20,15 @@ Prices are in US dollars per million tokens and come from the [OpenRouter models
 | Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 27 |
 | DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | 23 |
 | DeepSeek V4 Pro 0813 | `deepseek/deepseek-v4-pro-0813` | 22 |
-| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 13 |
+| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 14 |
 | GLM 5.1 | `z-ai/glm-5.1` | 12 |
 | DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash` | 11 |
 
-Several hosts can sell the same open-weight model, so a jump often means OpenRouter now lists a different host. The data cannot tell that apart from a price change by the lab.
+Prices move for at least three reasons, and one row alone does not tell you which:
+
+- **The lab changed its price.** This is rare for closed models.
+- **OpenRouter lists a different host.** Several hosts can sell the same open-weight model.
+- **The clock.** DeepSeek [charges double](https://api-docs.deepseek.com/quick_start/pricing) from 01:00 to 04:00 and from 06:00 to 10:00 UTC on weekdays, except Chinese public holidays. MiniMax M3.1 Flash has listed at half price from 15:00 to 01:00 UTC. Our six-hourly checks record each switch.
 
 ## Use it
 

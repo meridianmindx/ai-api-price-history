@@ -742,3 +742,4 @@ datetime_utc,id,input_usd_per_1m,output_usd_per_1m
 "2026-12-26T00:17:00+00:00","google/gemma-4-31b-it",0.089,0.148
 "2026-12-26T00:17:00+00:00","qwen/qwen3.5-397b-a17b",0.5,3.6
 "2026-12-26T02:23:00+00:00","minimax/minimax-m3.1-flash",0.15,0.6
+"2026-12-26T03:26:00+00:00","deepseek/deepseek-v4.1-flash-1017",0.04,0.3

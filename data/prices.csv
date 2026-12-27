@@ -56,7 +56,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",0.89,1.5069,0.2,,,,1048576,1777000679
 "deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1.32,3.96,0.044,,,,1048576,1786549364
 "deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",0.05,0.24,0.018,,0.05,0.15,1048576,1789021285
-"deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",0.04,0.3,0.0111,,0.035,0.149,1048576,1792225624
+"deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",0.045,0.25,0.0025,,0.035,0.149,1048576,1792225624
 "deepseek/deepseek-v4.1-flash-1214","DeepSeek V4.1 Flash 1214","deepseek",0.02,0.1,0.018,,0.026,0.151,1048576,1797250980
 "elorian/glimpse","Glimpse","elorian",0.6,3.0,0.06,,,,262144,1792206629
 "fireworks/ember-1","Ember-1","fireworks",3.0,15.0,0.3,,,,1048576,1790208461
@@ -89,10 +89,10 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "google/gemini-omni-1.2-flash","Gemini Omni 1.2 Flash","google",1.5,9.0,,,,,131072,1793898961
 "google/gemma-2-27b-it","Gemma 2 27B","google",0.65,0.65,,,,,8192,1720828800
 "google/gemma-3-12b-it","Gemma 3 12B","google",0.05,0.15,,,,,131072,1741902625
-"google/gemma-3-27b-it","Gemma 3 27B","google",0.08,0.16,,,,,131072,1741756359
+"google/gemma-3-27b-it","Gemma 3 27B","google",0.08,0.45,0.04,,,,131072,1741756359
 "google/gemma-3-4b-it","Gemma 3 4B","google",0.05,0.1,,,,,131072,1741905510
 "google/gemma-4-26b-a4b-it","Gemma 4 26B A4B ","google",0.05625,0.16875,0.028125,,,,262144,1775227989
-"google/gemma-4-31b-it","Gemma 4 31B","google",0.089,0.148,0.044,,,,262144,1775148486
+"google/gemma-4-31b-it","Gemma 4 31B","google",0.069,0.116,0.034,,,,262144,1775148486
 "gryphe/mythomax-l2-13b","MythoMax 13B","gryphe",0.08,0.11,,,,,4096,1688256000
 "ibm-granite/granite-4.2-8b","Granite 4.2 8B","ibm-granite",0.06,0.15,0.015,,,,131072,1788206780
 "inclusionai/ling-3.1-flash","Ling 3.1 Flash","inclusionai",0.075,0.225,0.015,,,,1048576,1790950024
@@ -125,7 +125,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "minimax/minimax-m2.5","MiniMax M2.5","minimax",0.3,1.2,0.06,,,,65536,1770908502
 "minimax/minimax-m2.7","MiniMax M2.7","minimax",0.6,1.8,,,,,196608,1773836697
 "minimax/minimax-m3","MiniMax M3","minimax",0.3,1.2,0.06,,0.224,0.88,1048576,1780245374
-"minimax/minimax-m3.1-flash","MiniMax M3.1 Flash","minimax",0.15,0.6,0.015,,,,1048576,1792379569
+"minimax/minimax-m3.1-flash","MiniMax M3.1 Flash","minimax",0.075,0.3,0.0075,,,,1048576,1792379569
 "minimax/minimax-m4","MiniMax M4","minimax",0.8,3.1,0.05,,,,1048576,1796311489
 "mistralai/codestral-2508","Codestral 2508","mistralai",0.3,0.9,0.03,,0.15,0.45,256000,1754079630
 "mistralai/ministral-14b-2512","Ministral 3 14B 2512","mistralai",0.2,0.2,0.02,,,,262144,1764681735
@@ -133,7 +133,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "mistralai/ministral-8b-2512","Ministral 3 8B 2512","mistralai",0.15,0.15,0.015,,0.075,0.075,262144,1764681654
 "mistralai/mistral-5-flash","Mistral 5 Flash","mistralai",0.084,0.24,0.01,,,,1048576,1797522689
 "mistralai/mistral-5-nano","Mistral 5 Nano","mistralai",0.042,0.12,0.005,,,,1048576,1797522689
-"mistralai/mistral-large-2512","Mistral Large 3 2512","mistralai",0.5,1.5,0.05,,0.25,0.75,262144,1764624472
+"mistralai/mistral-large-2512","Mistral Large 3 2512","mistralai",0.5,1.5,,,0.25,0.75,262144,1764624472
 "mistralai/mistral-large-4-0","Mistral Large 4","mistralai",0.7,2.1,0.07,,,,1048576,1791294122
 "mistralai/mistral-medium-3-5","Mistral Medium 3.5","mistralai",1.5,7.5,,,0.75,3.75,262144,1777570439
 "mistralai/mistral-nemo","Mistral Nemo","mistralai",0.029,0.03,,,,,131072,1721347200
@@ -232,7 +232,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "qwen/qwen3-14b","Qwen3 14B","qwen",0.12,0.24,,,,,40960,1745876478
 "qwen/qwen3-235b-a22b-2507","Qwen3 235B A22B Instruct 2507","qwen",0.14,0.8,0.05,,,,262144,1753119555
 "qwen/qwen3-30b-a3b","Qwen3 30B A3B","qwen",0.12,0.5,,,,,40960,1745878604
-"qwen/qwen3-30b-a3b-instruct-2507","Qwen3 30B A3B Instruct 2507","qwen",0.1,0.3,0.1,,,,262144,1753806965
+"qwen/qwen3-30b-a3b-instruct-2507","Qwen3 30B A3B Instruct 2507","qwen",0.09,0.3,,,,,262144,1753806965
 "qwen/qwen3-32b","Qwen3 32B","qwen",0.08,0.28,,,,,131072,1745875945
 "qwen/qwen3-coder","Qwen3 Coder 480B A35B","qwen",0.3,1.0,0.1,,,,262144,1753230546
 "qwen/qwen3-coder-30b-a3b-instruct","Qwen3 Coder 30B A3B Instruct","qwen",0.15,0.6,,,,,262144,1753972379
@@ -258,7 +258,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "qwen/qwen3.7-max","Qwen3.7 Max","qwen",1.475,4.425,0.295,1.84375,,,1000000,1779376861
 "qwen/qwen3.7-plus","Qwen3.7 Plus","qwen",0.32,1.28,0.064,0.4,0.23,0.92,1000000,1780491783
 "qwen/qwen3.8-2.4t-a95b","Qwen3.8 2.4T A95B","qwen",2.0,6.0,0.25,,,,1000000,1786551702
-"qwen/qwen3.8-27b","Qwen3.8 27B","qwen",0.06,1.96,0.059,,0.16,2.0,1024000,1786722910
+"qwen/qwen3.8-27b","Qwen3.8 27B","qwen",0.04,2.3,0.02,,0.16,2.0,1024000,1786722910
 "qwen/qwen3.8-flash","Qwen3.8 Flash","qwen",0.15,0.47,0.016,0.2,,,1000000,1787773060
 "qwen/qwen3.8-max-0902","Qwen3.8 Max (0902)","qwen",2.0,6.0,0.25,2.5,1.15,3.45,1000000,1788469704
 "qwen/qwen3.8-max-prime","Qwen3.8 Max Prime","qwen",4.0,12.0,0.5,,,,1000000,1790191228

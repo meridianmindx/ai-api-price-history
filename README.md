@@ -9,20 +9,20 @@ Prices are in US dollars per million tokens and come from the [OpenRouter models
 
 ## What changed
 
-286 of 343 tracked models have kept their first price. The latest change was on 2026-12-26. These models moved most often:
+285 of 343 tracked models have kept their first price. The latest change was on 2026-12-27. These models moved most often:
 
 | Model | ID | Changes |
 |---|---|---|
 | DeepSeek V4 Pro 0423 | `deepseek/deepseek-v4-pro` | 47 |
-| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 34 |
+| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 35 |
 | Qwen3.5-9B | `qwen/qwen3.5-9b` | 31 |
 | Qwen3.6 35B A3B | `qwen/qwen3.6-35b-a3b` | 30 |
 | Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 27 |
 | DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | 23 |
 | DeepSeek V4 Pro 0813 | `deepseek/deepseek-v4-pro-0813` | 22 |
-| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 14 |
+| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 15 |
+| DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash` | 13 |
 | GLM 5.1 | `z-ai/glm-5.1` | 12 |
-| DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash` | 11 |
 
 Prices move for at least three reasons, and one row alone does not tell you which:
 

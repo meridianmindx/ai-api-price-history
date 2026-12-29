@@ -1,6 +1,6 @@
 # AI API price history
 
-List prices for 326 AI models, plus every price change we have seen since 2026-12-09. Updated daily from checks every six hours.
+List prices for 322 AI models, plus every price change we have seen since 2026-12-09. Updated daily from checks every six hours.
 
 - **[data/price-history.csv](data/price-history.csv)**: one row when we first saw a model, then one row for each change in its input or output price.
 - **[data/prices.csv](data/prices.csv)**: current input, output, cache and batch prices, with context windows.
@@ -9,18 +9,18 @@ Prices are in US dollars per million tokens and come from the [OpenRouter models
 
 ## What changed
 
-284 of 343 tracked models have kept their first price. The latest change was on 2026-12-28. These models moved most often:
+283 of 343 tracked models have kept their first price. The latest change was on 2026-12-29. These models moved most often:
 
 | Model | ID | Changes |
 |---|---|---|
 | DeepSeek V4 Pro 0423 | `deepseek/deepseek-v4-pro` | 47 |
-| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 37 |
+| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 39 |
 | Qwen3.5-9B | `qwen/qwen3.5-9b` | 31 |
 | Qwen3.6 35B A3B | `qwen/qwen3.6-35b-a3b` | 30 |
-| Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 27 |
+| Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 29 |
 | DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | 25 |
 | DeepSeek V4 Pro 0813 | `deepseek/deepseek-v4-pro-0813` | 22 |
-| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 17 |
+| DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 18 |
 | DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash` | 13 |
 | GLM 5.1 | `z-ai/glm-5.1` | 13 |
 

@@ -9,19 +9,19 @@ Prices are in US dollars per million tokens and come from the [OpenRouter models
 
 ## What changed
 
-283 of 343 tracked models have kept their first price. The latest change was on 2026-12-30. These models moved most often:
+283 of 343 tracked models have kept their first price. The latest change was on 2026-12-31. These models moved most often:
 
 | Model | ID | Changes |
 |---|---|---|
-| DeepSeek V4 Pro 0423 | `deepseek/deepseek-v4-pro` | 48 |
-| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 41 |
-| Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 31 |
+| DeepSeek V4 Pro 0423 | `deepseek/deepseek-v4-pro` | 50 |
+| MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 43 |
+| Gemma 4 26B A4B  | `google/gemma-4-26b-a4b-it` | 33 |
 | Qwen3.5-9B | `qwen/qwen3.5-9b` | 31 |
 | Qwen3.6 35B A3B | `qwen/qwen3.6-35b-a3b` | 30 |
-| DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | 26 |
+| DeepSeek V4.1 Flash 1214 | `deepseek/deepseek-v4.1-flash-1214` | 28 |
 | DeepSeek V4 Pro 0813 | `deepseek/deepseek-v4-pro-0813` | 22 |
 | DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 18 |
-| Gemma 4 31B | `google/gemma-4-31b-it` | 14 |
+| Gemma 4 31B | `google/gemma-4-31b-it` | 17 |
 | DeepSeek V4.1 Flash | `deepseek/deepseek-v4.1-flash` | 13 |
 
 Prices move for at least three reasons, and one row alone does not tell you which:

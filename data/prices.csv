@@ -5,7 +5,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "aion-labs/aion-3.5","Aion 3.5","aion-labs",3.0,6.0,0.75,,,,262144,1790170961
 "aion-labs/aion-3.5-mini","Aion 3.5 Mini","aion-labs",0.7,1.4,0.18,,,,262144,1790170962
 "aion-labs/aion-rp-llama-3.1-8b","Aion-RP 1.0 (8B)","aion-labs",0.8,1.6,,,,,32768,1738696718
-"amazon/ergo-1.0","Amazon Ergo","amazon",1.0,3.0,0.03,,0.44,1.317,1048576,1796147413
+"amazon/ergo-1.0","Amazon Ergo","amazon",1.0,3.0,0.03,,0.409,1.226,1048576,1796147413
 "amazon/nova-2-lite-v1","Nova 2 Lite","amazon",0.33,2.75,,,,,1000000,1764696672
 "amazon/nova-lite-v1","Nova Lite 1.0","amazon",0.06,0.24,,,,,300000,1733437363
 "amazon/nova-micro-v1","Nova Micro 1.0","amazon",0.035,0.14,,,,,128000,1733437237
@@ -55,7 +55,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "deepseek/deepseek-v4-flash-vision-exp","DeepSeek V4 Flash Vision Exp","deepseek",0.2156,0.6468,0.0069,,,,1048576,1787311563
 "deepseek/deepseek-v4-pro","DeepSeek V4 Pro 0423","deepseek",1.3,2.6,0.1,,,,1048576,1777000679
 "deepseek/deepseek-v4-pro-0813","DeepSeek V4 Pro 0813","deepseek",1.32,3.96,0.044,,,,1048576,1786549364
-"deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",0.05,0.24,0.024,,0.05,0.15,1048576,1789021285
+"deepseek/deepseek-v4.1-flash","DeepSeek V4.1 Flash","deepseek",0.13,0.59,0.002,,0.05,0.15,1048576,1789021285
 "deepseek/deepseek-v4.1-flash-1017","DeepSeek V4.1 Flash 1017","deepseek",0.04,0.3,0.0111,,0.035,0.149,1048576,1792225624
 "deepseek/deepseek-v4.1-flash-1214","DeepSeek V4.1 Flash 1214","deepseek",0.15,0.6,0.003,,0.05,0.15,1048576,1797250980
 "elorian/glimpse","Glimpse","elorian",0.6,3.0,0.06,,,,262144,1792206629
@@ -71,9 +71,9 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "google/gemini-3.1-pro-preview-customtools","Gemini 3.1 Pro Preview Custom Tools","google",2.0,12.0,0.2,0.375,,,1048576,1772045923
 "google/gemini-3.5-flash","Gemini 3.5 Flash","google",1.5,9.0,0.15,0.083333,0.75,4.5,1048576,1779193800
 "google/gemini-3.5-flash-lite","Gemini 3.5 Flash Lite","google",0.3,2.5,0.03,0.083333,0.15,1.25,1048576,1784646726
-"google/gemini-3.6-flash","Gemini 3.6 Flash","google",0.75,3.75,0.075,0.041667,0.375,1.875,1048576,1784646733
-"google/gemini-3.7-flash","Gemini 3.7 Flash","google",0.75,3.75,0.075,0.041667,0.375,1.875,1048576,1786640581
-"google/gemini-3.8-flash","Gemini 3.8 Flash","google",0.825,4.125,0.0825,0.041667,0.375,1.875,1048576,1788362056
+"google/gemini-3.6-flash","Gemini 3.6 Flash","google",1.5,7.5,0.15,0.083333,0.75,3.75,1048576,1784646733
+"google/gemini-3.7-flash","Gemini 3.7 Flash","google",1.5,7.5,0.15,0.083333,0.75,3.75,1048576,1786640581
+"google/gemini-3.8-flash","Gemini 3.8 Flash","google",1.65,8.25,0.165,0.083333,0.75,3.75,1048576,1788362056
 "google/gemini-4-argon","Gemini 4 Argon","google",4.0,20.0,0.2,,2.0,10.0,1048576,1791907477
 "google/gemini-4-carbon","Gemini 4 Carbon","google",4.0,20.0,0.2,,2.0,10.0,1048576,1794326871
 "google/gemini-4-hydrogen","Gemini 4 Hydrogen","google",1.5,7.5,0.075,,0.75,3.75,1048576,1794506460
@@ -87,8 +87,8 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "google/gemma-3-12b-it","Gemma 3 12B","google",0.05,0.15,,,,,131072,1741902625
 "google/gemma-3-27b-it","Gemma 3 27B","google",0.08,0.45,0.04,,,,131072,1741756359
 "google/gemma-3-4b-it","Gemma 3 4B","google",0.04,0.05,0.02,,,,131072,1741905510
-"google/gemma-4-26b-a4b-it","Gemma 4 26B A4B ","google",0.0455,0.221,0.02275,,,,262144,1775227989
-"google/gemma-4-31b-it","Gemma 4 31B","google",0.079,0.132,0.039,,,,262144,1775148486
+"google/gemma-4-26b-a4b-it","Gemma 4 26B A4B ","google",0.024,0.086,0.012,,,,262144,1775227989
+"google/gemma-4-31b-it","Gemma 4 31B","google",0.059,0.098,0.029,,,,262144,1775148486
 "gryphe/mythomax-l2-13b","MythoMax 13B","gryphe",0.08,0.11,,,,,4096,1688256000
 "ibm-granite/granite-4.2-8b","Granite 4.2 8B","ibm-granite",0.06,0.15,0.015,,,,131072,1788206780
 "inclusionai/ling-3.1-flash","Ling 3.1 Flash","inclusionai",0.4,1.2,0.08,,,,1048576,1790950024
@@ -125,11 +125,11 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "mistralai/ministral-14b-2512","Ministral 3 14B 2512","mistralai",0.2,0.2,0.02,,,,262144,1764681735
 "mistralai/ministral-3b-2512","Ministral 3 3B 2512","mistralai",0.1,0.1,0.01,,,,131072,1764681560
 "mistralai/ministral-8b-2512","Ministral 3 8B 2512","mistralai",0.15,0.15,0.015,,0.075,0.075,262144,1764681654
-"mistralai/mistral-5-flash","Mistral 5 Flash","mistralai",0.084,0.24,0.01,,,,1048576,1797522689
-"mistralai/mistral-5-nano","Mistral 5 Nano","mistralai",0.042,0.12,0.005,,,,1048576,1797522689
-"mistralai/mistral-large-2512","Mistral Large 3 2512","mistralai",0.5,1.5,,,0.25,0.75,262144,1764624472
+"mistralai/mistral-5-flash","Mistral 5 Flash","mistralai",0.168,0.48,0.02,,,,1048576,1797522689
+"mistralai/mistral-5-nano","Mistral 5 Nano","mistralai",0.084,0.24,0.01,,,,1048576,1797522689
+"mistralai/mistral-large-2512","Mistral Large 3 2512","mistralai",0.5,1.5,0.05,,0.25,0.75,262144,1764624472
 "mistralai/mistral-large-4-0","Mistral Large 4","mistralai",0.7,2.1,0.07,,,,1048576,1791294122
-"mistralai/mistral-medium-3-5","Mistral Medium 3.5","mistralai",1.5,7.5,,,0.75,3.75,262144,1777570439
+"mistralai/mistral-medium-3-5","Mistral Medium 3.5","mistralai",1.5,7.5,0.15,,0.75,3.75,262144,1777570439
 "mistralai/mistral-nemo","Mistral Nemo","mistralai",0.029,0.03,,,,,131072,1721347200
 "mistralai/mistral-small-24b-instruct-2501","Mistral Small 3","mistralai",0.05,0.08,,,,,32768,1738255409
 "mistralai/mistral-small-2603","Mistral Small 4","mistralai",0.15,0.6,0.015,,0.075,0.3,262144,1773695685
@@ -207,7 +207,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "openai/gpt-chat-latest","GPT Chat Latest","openai",5.0,30.0,0.5,,,,400000,1778000212
 "openai/gpt-oss-120b","gpt-oss-120b","openai",0.09,0.36,,,0.0296,0.136,131072,1754414231
 "openai/gpt-oss-20b","gpt-oss-20b","openai",0.03,0.13,0.03,,0.024,0.112,131072,1754414229
-"openai/gpt-oss-safeguard-20b","gpt-oss-safeguard-20b","openai",0.17,0.36,0.09,,,,131072,1761752836
+"openai/gpt-oss-safeguard-20b","gpt-oss-safeguard-20b","openai",0.07,0.2,,,,,131072,1761752836
 "particle-ai/particle-1","Particle-1","particle-ai",0.07,0.5,0.03,,,,1048576,1793207893
 "perceptron/perceptron-mk1","Perceptron Mk1","perceptron",0.15,1.5,,,,,32768,1778597029
 "perceptron/perceptron-mk1.5","Perceptron Mk1.5","perceptron",0.15,1.5,,,,,36864,1790352661
@@ -229,7 +229,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "qwen/qwen3-30b-a3b-instruct-2507","Qwen3 30B A3B Instruct 2507","qwen",0.1,0.32,0.05,,,,262144,1753806965
 "qwen/qwen3-32b","Qwen3 32B","qwen",0.08,0.28,,,,,131072,1745875945
 "qwen/qwen3-coder","Qwen3 Coder 480B A35B","qwen",0.3,1.0,0.1,,,,262144,1753230546
-"qwen/qwen3-coder-30b-a3b-instruct","Qwen3 Coder 30B A3B Instruct","qwen",0.07,0.28,,,,,262144,1753972379
+"qwen/qwen3-coder-30b-a3b-instruct","Qwen3 Coder 30B A3B Instruct","qwen",0.15,0.6,,,,,262144,1753972379
 "qwen/qwen3-coder-flash","Qwen3 Coder Flash","qwen",0.195,0.975,0.039,0.24375,,,1000000,1758115536
 "qwen/qwen3-coder-next","Qwen3 Coder Next","qwen",0.12,0.8,0.07,,,,262144,1770164101
 "qwen/qwen3-next-80b-a3b-instruct","Qwen3 Next 80B A3B Instruct","qwen",0.09,1.1,,,,,262144,1757612213
@@ -237,7 +237,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "qwen/qwen3-vl-30b-a3b-instruct","Qwen3 VL 30B A3B Instruct","qwen",0.15,0.6,,,,,262144,1759794476
 "qwen/qwen3-vl-8b-instruct","Qwen3 VL 8B Instruct","qwen",0.25,0.75,0.12,,,,262144,1760463308
 "qwen/qwen3.5-122b-a10b","Qwen3.5-122B-A10B","qwen",0.26,2.08,,,,,262144,1772053789
-"qwen/qwen3.5-27b","Qwen3.5-27B","qwen",0.26,2.6,,,,,262144,1772053810
+"qwen/qwen3.5-27b","Qwen3.5-27B","qwen",0.195,1.56,,,,,262144,1772053810
 "qwen/qwen3.5-35b-a3b","Qwen3.5-35B-A3B","qwen",0.14,1.0,0.05,,,,262144,1772053822
 "qwen/qwen3.5-397b-a17b","Qwen3.5 397B A17B","qwen",0.5,3.6,0.3,,,,262144,1771223018
 "qwen/qwen3.5-9b","Qwen3.5-9B","qwen",0.085,0.125,0.0765,,,,262144,1773152396
@@ -266,6 +266,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "relace/relace-apply-3","Relace Apply 3","relace",0.85,1.25,,,,,256000,1758891572
 "relace/relace-search","Relace Search","relace",1.0,3.0,,,,,256000,1765213560
 "ricursiveai/ripple-65b-preview","Ripple 65B Preview","ricursiveai",0.2,0.6,0.02,,,,131072,1793818990
+"river/river-1-base","River-1 Base","river",0.5,2.5,0.05,,,,1048576,1798811598
 "sakana/fugu-max","Fugu Max","sakana",2.0,6.0,0.25,,,,1000000,1789104771
 "sakana/fugu-ultra","Fugu Ultra","sakana",5.0,30.0,0.5,,,,1000000,1782276303
 "sakana/fugu-ultra-v2","Fugu Ultra v2","sakana",5.0,30.0,0.5,,,,1000000,1789105383
@@ -310,7 +311,7 @@ id,name,provider,in,out,cr,cw,bin,bout,ctx,created
 "z-ai/glm-4.7","GLM 4.7","z-ai",0.4,1.75,0.08,,,,202752,1766378014
 "z-ai/glm-4.7-flash","GLM 4.7 Flash","z-ai",0.0605,0.4,,,,,131072,1768833913
 "z-ai/glm-5","GLM 5","z-ai",0.6,1.92,0.12,,,,204800,1770829182
-"z-ai/glm-5.1","GLM 5.1","z-ai",1.95,6.2,0.312,,,,204800,1775578025
+"z-ai/glm-5.1","GLM 5.1","z-ai",1.19,3.74,0.6,,,,204800,1775578025
 "z-ai/glm-5.2","GLM 5.2","z-ai",0.065,5.2,0.055,,,,1048576,1781631930
 "z-ai/glm-5.3","GLM 5.3","z-ai",0.0774,1.554,0.0765,,0.28,1.249,1048576,1787086655
 "z-ai/glm-5.3-flash","GLM 5.3 Flash","z-ai",0.075,0.25,0.015,,0.023,0.068,1048576,1787752741
